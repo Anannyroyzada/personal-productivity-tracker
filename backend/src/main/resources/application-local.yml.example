@@ -1,0 +1,12 @@
+# Copy this file to application-local.yml (which is git-ignored) and fill in
+# real values, then run with: -Dspring-boot.run.profiles=local
+#
+# NEVER commit real credentials.
+
+jwt:
+  secret: "replace-with-a-random-secret-of-at-least-32-bytes"
+
+spring:
+  datasource:
+    username: "your-db-username"
+    password: "your-db-password"
