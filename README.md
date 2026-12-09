@@ -112,4 +112,5 @@ Protected routes require `Authorization: Bearer <token>`.
 ## Configuration notes
 
 - No credentials or secrets are committed. `application.yml` uses environment placeholders (`JWT_SECRET`, `DB_USERNAME`, `DB_PASSWORD`), and local overrides live in `application-local.yml`, which is git-ignored.
+- `CORS_ALLOWED_ORIGINS` (comma-separated) controls which frontend origins may call the API; it defaults to the common Vite ports (5173, 3000, 3010) on `localhost` and `127.0.0.1`.
 - `ddl-auto=update` is used for development. Use a migration tool (Flyway/Liquibase) in production.
